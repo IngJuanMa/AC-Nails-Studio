@@ -19,7 +19,7 @@ const Hero = () => {
           transition={{ duration: 1, ease: 'easeOut' }}
           style={{ width: '10em', height: '10em' }}
           className="mt-auto"
-          src="/src/assets/img/6.png"
+          src="/img/6.png"
           alt="logotipo blanco"
         />
       </div>
@@ -37,7 +37,7 @@ const Hero = () => {
           style={{ backgroundColor: '#000000d5' }}
         >
           <img
-            src="/src/assets/img/5.png"
+            src="/img/5.png"
             style={{ width: '6.3em', height: '6.5em', borderRadius: '30px' }}
             alt="imagen de referencia"
           />
@@ -56,7 +56,7 @@ const Hero = () => {
             <div className="d-flex gap-2 mt-2">
               <div className="avatar-container">
                 <img
-                  src="/src/assets/img/9.png"
+                  src="/img/9.png"
                   alt="avatar"
                   className="avatar"
                 />
@@ -80,7 +80,7 @@ const Hero = () => {
             <div style={{ display: 'flex', alignItems: 'center' }}>
               <div style={{ display: 'flex', position: 'relative' }}>
                 <img
-                  src="/src/assets/img/8.jpg"
+                  src="/img/8.jpg"
                   alt="inspo"
                   style={{
                     width: '3em',
@@ -93,7 +93,7 @@ const Hero = () => {
                   }}
                 />
                 <img
-                  src="/src/assets/img/12.jpg"
+                  src="/img/12.jpg"
                   alt="inspo"
                   style={{
                     width: '3em',
@@ -107,7 +107,7 @@ const Hero = () => {
                   }}
                 />
                 <img
-                  src="/src/assets/img/11.jpg"
+                  src="/img/11.jpg"
                   alt="inspo"
                   style={{
                     width: '3em',

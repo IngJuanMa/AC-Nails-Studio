@@ -1,5 +1,5 @@
 .hero{
-    background-image:url(../assets/img/fondohero2.png);
+    background-image:url(/img/fondohero2.png);
     background-size: cover;
     background-position: center;
 }
