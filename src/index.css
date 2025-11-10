@@ -1,0 +1,28 @@
+:root{
+  --brand-black: #000000;
+  --brand-gold: #FFD700;
+}
+
+/* Bootstrap variables override (affects btn-primary, etc) */
+:root{
+  --bs-body-bg: var(--brand-black);
+  --bs-body-color: #ffffff;
+  --bs-primary: var(--brand-gold);
+}
+
+/* Base */
+body {
+  background: var(--brand-black);
+  color: #fff;
+  font-family: 'Open Sans', sans-serif;
+}
+
+/* Utilidades rápidas */
+.text-gold { color: var(--brand-gold) !important; }
+.bg-gold { background: var(--brand-gold) !important; color: #000 !important; }
+
+/* Pequeña animación para botones */
+.btn-ghost {
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.btn-ghost:hover { transform: translateY(-3px); box-shadow: 0 6px 18px rgba(0,0,0,0.3); }
