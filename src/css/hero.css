@@ -1,11 +1,12 @@
 .hero{
-    background-image:url(/img/fondohero2.png);
+    background-image:url(/img/fondohero6.png);
     background-size: cover;
     background-position: center;
 }
 
 .banner{
-    background-color: rgb(240, 248, 255);
+    /* background-color: rgb(240, 248, 255); */
+    background-color: #FAFAF8;
     border-top-left-radius: 50px;
     border-top-right-radius: 50px;
 }
