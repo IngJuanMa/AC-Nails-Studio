@@ -7,17 +7,17 @@ const Hero = () => {
   return (
     <section
       className="hero text-center"
-      style={{ backgroundColor: '#000', height: '95vh' }}
+      style={{ backgroundColor: '#000', height: '100vh' }}
     >
       <div
-        className="d-flex justify-content-center align-content-center"
-        style={{ height: '55vh' }}
+        className="d-flex justify-content-center align-content-center imagen-angela"
+        style={{ height: '50vh' }}
       >
         <motion.img
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, ease: 'easeOut' }}
-          style={{ width: '10em', height: '10em' }}
+          style={{ width: '8em', height: '8em' }}
           className="mt-auto"
           src="/img/6.png"
           alt="logotipo blanco"
@@ -26,14 +26,14 @@ const Hero = () => {
 
       {/* Animación de subida para el banner */}
       <motion.div
-        className="p-2 banner shadow border justify-content-center"
-        style={{ height: '40vh' }}
+        className="p-1 banner shadow border justify-content-center"
+        style={{ height: '50vh' }}
         initial={{ opacity: 0, y: 80 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 1.2, ease: 'easeOut', delay: 0.3 }}
       >
         <div
-          className="p-3 container gap-2 d-flex justify-content-center align-items-center banner_2"
+          className="p-2 px-3 container border gap-2 d-flex justify-content-center align-items-center banner_2"
           style={{ backgroundColor: '#000000cd' }}
         >
           <img
@@ -53,14 +53,14 @@ const Hero = () => {
             <small className="text-white" style={{ fontSize: '1.5rem' }}>
               Manicure Art
             </small>
-            <div className="d-flex gap-2 mt-2">
+            <div className="d-flex gap-2 my-2">
               <div className="avatar-container">
                 <img
                   src="/img/9.png"
                   alt="avatar"
                   className="avatar"
                 />
-                <div className="check-icon">✔</div>
+                {/* <div className="check-icon">✔</div> */}
               </div>
               <div className="d-flex text-start flex-column justify-content-center">
                 <h7 style={{ fontSize: '11px' }}>
@@ -74,7 +74,7 @@ const Hero = () => {
 
         <div className="my-4 d-flex mx-2">
           <div className="w-50 d-flex flex-column">
-            <h7 className="text-start text-black-50 mb-2">
+            <h7 className="text-center text-black-50 mb-2" style={{ fontSize: '0.8rem' }}>
               Variedad de técnicas
             </h7>
             <div style={{ display: 'flex', alignItems: 'center' }}>
@@ -149,7 +149,7 @@ const Hero = () => {
         </div>
 
         <motion.div
-          className="mt-3 w-100"
+          className="mt-1 w-100"
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.6 }}
@@ -160,13 +160,13 @@ const Hero = () => {
               border: '1px solid black',
               backgroundColor: '#000000d5',
               height: '2em',
-              fontSize: '1.1em',
+              fontSize: '1em',
             }}
             href="#"
             data-bs-toggle="modal"
             data-bs-target="#bookingModal"
           >
-            Solicitar cita
+             <i class="bi bi-journal-bookmark me-1"></i> Solicitar cita
           </a>
           <a
             className="btn btn-sm rounded-3 shadow text-black"
@@ -174,7 +174,7 @@ const Hero = () => {
             style={{
               border: '1px solid black',
               height: '2em',
-              fontSize: '1.1em',
+              fontSize: '1em',
             }}
           >
             Ver portafolio

@@ -46,4 +46,15 @@
   box-shadow: 0 0 3px rgba(0,0,0,0.2);
 }
 
+@media (min-height: 668px) {
+    .banner{
+      margin-top: auto;
+        height: 40vh !important;
+        border: 2px solid green;
+    }
+    .imagen-angela{
+        height: 60vh !important;
+    }
+}
+
 

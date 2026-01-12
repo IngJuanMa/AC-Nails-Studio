@@ -30,10 +30,10 @@ const SelectedDate = () => {
 
   return (
     <div style={{ display: "flex", flexDirection: "column" }}>
-      <small className="text-black-50" style={{  fontSize: "0.9em" }}>Selecciona tu fecha</small>
-      <h3 className="text-black" style={{ margin: "0.2em 0", fontWeight: "700" }}>
+      <small className="text-black-50" style={{  fontSize: "0.8em" }}>Selecciona tu fecha</small>
+      <h5 className="text-black" style={{ margin: "0.2em 0", fontWeight: "700" }}>
         {nombreDia} {fechaFormateada}
-      </h3>
+      </h5>
       <small style={{ color: "#555", fontWeight: "500" }}>
         {horaInicio}:{minutosInicio} - {horaFin}:{minutosFin}
       </small>
