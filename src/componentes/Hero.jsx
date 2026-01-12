@@ -7,11 +7,11 @@ const Hero = () => {
   return (
     <section
       className="hero text-center"
-      style={{ backgroundColor: '#000', height: '100vh' }}
+      style={{ backgroundColor: '#000', height: '95vh' }}
     >
       <div
         className="d-flex justify-content-center align-content-center"
-        style={{ height: '60vh' }}
+        style={{ height: '55vh' }}
       >
         <motion.img
           initial={{ opacity: 0, y: 40 }}
@@ -34,7 +34,7 @@ const Hero = () => {
       >
         <div
           className="p-3 container gap-2 d-flex justify-content-center align-items-center banner_2"
-          style={{ backgroundColor: '#000000d5' }}
+          style={{ backgroundColor: '#000000cd' }}
         >
           <img
             src="/img/5.png"
