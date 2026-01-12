@@ -7,11 +7,11 @@ const Hero = () => {
   return (
     <section
       className="hero text-center"
-      style={{ backgroundColor: '#000', height: '100vh' }}
+      style={{ backgroundColor: '#000', height: '95vh' }}
     >
       <div
         className="d-flex justify-content-center align-content-center imagen-angela"
-        style={{ height: '50vh' }}
+        style={{ height: '49vh' }}
       >
         <motion.img
           initial={{ opacity: 0, y: 40 }}
@@ -27,7 +27,7 @@ const Hero = () => {
       {/* Animación de subida para el banner */}
       <motion.div
         className="p-1 banner shadow border justify-content-center"
-        style={{ height: '50vh' }}
+        style={{ height: '46vh' }}
         initial={{ opacity: 0, y: 80 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 1.2, ease: 'easeOut', delay: 0.3 }}
