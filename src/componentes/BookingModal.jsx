@@ -3,24 +3,41 @@ import React, { useState } from "react";
 export default function BookingModal() {
     const [form, setForm] = useState({ name: "", phone: "", service: "", date: "", time: "" });
 
+    // REEMPLAZA ESTE NÚMERO: Usa el código de país + número sin espacios (ej: 573001234567)
+    const TU_NUMERO_WHATSAPP = "573215813956"; 
+
     function handleChange(e) {
         setForm(prev => ({ ...prev, [e.target.name]: e.target.value }));
     }
 
     function handleSubmit(e) {
         e.preventDefault();
-        // Aquí enviarías datos a tu backend / API. Por ahora solo log y notificación.
-        console.log("Reserva enviada:", form);
 
-        // Cerrar modal programáticamente usando bootstrap JS global
+        // 1. Construir el cuerpo del mensaje
+        const mensaje = 
+            `*Nueva Reserva*%0A` + // %0A es un salto de línea
+            `--------------------------%0A` +
+            `👤 *Nombre:* ${form.name}%0A` +
+            `📞 *WhatsApp:* ${form.phone}%0A` +
+            `💅 *Servicio:* ${form.service}%0A` +
+            `📅 *Fecha:* ${form.date}%0A` +
+            `⏰ *Hora:* ${form.time}%0A%0A` +
+            `_Enviado desde el sitio web_`;
+
+        // 2. Crear el link de WhatsApp
+        const whatsappUrl = `https://wa.me/${TU_NUMERO_WHATSAPP}?text=${mensaje}`;
+
+        // 3. Abrir WhatsApp en una nueva pestaña
+        window.open(whatsappUrl, "_blank");
+
+        // --- Lógica original para cerrar el modal ---
         if (typeof window !== "undefined" && window.bootstrap) {
             const modalEl = document.getElementById("bookingModal");
             const bsModal = window.bootstrap.Modal.getInstance(modalEl) || new window.bootstrap.Modal(modalEl);
             bsModal.hide();
         }
 
-        // mostrar alerta simple (puedes reemplazar por toast)
-        alert("¡Reserva enviada! Pronto te contactamos para confirmarla.");
+        alert("¡Redirigiendo a WhatsApp para confirmar tu reserva!");
         setForm({ name: "", phone: "", service: "", date: "", time: "" });
     }
 
@@ -38,8 +55,8 @@ export default function BookingModal() {
                             <input name="name" value={form.name} onChange={handleChange} className="form-control" required />
                         </div>
                         <div className="mb-2">
-                            <label className="form-label">Teléfono / WhatsApp</label>
-                            <input name="phone" value={form.phone} onChange={handleChange} className="form-control" required />
+                            <label className="form-label">Teléfono / WhatsApp de contacto</label>
+                            <input name="phone" value={form.phone} onChange={handleChange} className="form-control" placeholder="Ej: +57 300..." required />
                         </div>
                         <div className="mb-2">
                             <label className="form-label">Servicio</label>
@@ -63,7 +80,7 @@ export default function BookingModal() {
                     </div>
                     <div className="modal-footer border-0">
                         <button type="button" className="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
-                        <button type="submit" className="btn bg-gold">Enviar reserva</button>
+                        <button type="submit" className="btn bg-gold">Enviar a WhatsApp</button>
                     </div>
                 </form>
             </div>

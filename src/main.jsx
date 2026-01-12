@@ -16,7 +16,7 @@ createRoot(document.getElementById('root')).render(
         <Hero />
         <Servicios />
         <Portafolio />
-        <Contacto/>
+        {/* <Contacto/> */}
         <Footer/>
         <BookingModal/>
       {/* Botón flotante para reservar */}
